@@ -1,0 +1,16 @@
+{
+  "ASM_RAW": "\\\\172.22.100.200\\EX Report",
+  "A_OUTBOX": "\\\\10.201.216.101\\생산부\\SMTPnPLog\\SMT_PnPDataParser\\A_Outbox",
+  "B_OUTBOX": "D:\\SMT_PnPDataParser_ASM\\B_OUTBOX",
+  "MERGE_DIR": "D:\\SMT_PnPDataParser_ASM\\MERGE",
+  "PARTMASTER": "D:\\SMT_PnPDataParser_ASM\\archive\\partmaster.csv",
+  "ARCHIVE_ASM": "D:\\SMT_PnPDataParser_ASM\\archive\\ASM",
+  "ARCHIVE_OUTBOX": "D:\\SMT_PnPDataParser_ASM\\archive\\OUTBOX_MERGED",
+  "STATE_DB": "D:\\SMT_PnPDataParser_ASM\\MERGE\\collector_state.db",
+  "MERGE_DB": "\\\\10.201.216.101\\생산부\\SMTPnPLog\\SMT_PnPDataParser\\SMTPnPLog.db",
+  "MOVE_RAW_TO_ARCHIVE": false,
+  "PROCESS_FROM_DATE": "2026-01-29",
+  "ASM_POLL_SEC": 10800,
+  "MERGE_POLL_SEC": 600,
+  "LOOP_TICK_SEC": 30
+}

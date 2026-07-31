@@ -1,0 +1,7 @@
+# Windows 7 + Python 3.8.10 용 (마지막 Win7 지원 조합)
+# https://www.python.org/downloads/release/python-3810/
+pandas==1.5.3
+openpyxl==3.1.2
+pyarrow==12.0.1
+pystray==0.19.5
+Pillow==10.3.0

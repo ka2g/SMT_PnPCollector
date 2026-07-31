@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.spec
+
+# PyInstaller / build outputs
+build/
+dist/
+*.exe
+
+# Keep tray helper source; ignore built tray exes in helper folder
+!node-b/tray-helper/*.cs
+!node-b/tray-helper/*.bat
+node-b/tray-helper/*.exe
+
+# Node
+node-b/node_modules/
+# Runtime data / local paths
+MERGE/
+A_OUTBOX/
+B_OUTBOX/
+HANWHA/
+ASM/
+*.db
+*.db-wal
+*.db-shm
+*.parquet
+*.log
+collector-b-crash.txt
+collector-b-tray-error.txt
+.collector-*
+_collector_b_tray.ps1
+
+# Local config (paths differ per PC) — examples stay tracked
+config.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

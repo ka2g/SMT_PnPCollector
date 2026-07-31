@@ -1,0 +1,25 @@
+{
+  "name": "smt-pnp-collector-b",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ASM + MERGE collector for Windows 7 (Node 12 / pkg)",
+  "main": "collector-b.js",
+  "bin": "collector-b.js",
+  "scripts": {
+    "start": "node collector-b.js",
+    "once": "node collector-b.js --once",
+    "build": "pkg collector-b.js --config pkg.json -o ../dist/SMT_PnP_Collector_B.exe && npm run stage",
+    "stage": "node scripts/stage.js"
+  },
+  "engines": {
+    "node": ">=12"
+  },
+  "dependencies": {
+    "iconv-lite": "^0.6.3",
+    "sql.js": "1.6.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
